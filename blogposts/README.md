@@ -45,3 +45,4 @@ This file contains links to Dapr blog posts written by community members. This f
 | Sachin Sunkle | @sachinsu | [Why use Dapr for Distributed Applications?](https://sachinsu.github.io/posts/dapr/) |
 | Victor Moni | @VictorMoni | [State and Events in Dapr: Following an Order from Start to Finish](https://dev.to/victormoni/state-and-events-in-dapr-following-an-order-from-start-to-finish-4mfh) |
 | Orlando Ezequiel Salazar Cruz | @Ezequie1Sc | [From Student to Open Source Contributor: My Journey with Dapr](https://dev.to/ezequie1sc/from-student-to-open-source-contributor-my-journey-with-dapr-4694) |
+| Hirak Nath | @Hirak-abc | [My first Dapr Workflow: turning a letter to Santa into a gift code](https://dev.to/hirakabc/my-first-dapr-workflow-turning-a-letter-to-santa-into-a-gift-code-32ni) |
